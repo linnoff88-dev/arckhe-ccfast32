@@ -1,23 +1,23 @@
-[![arckhe-ccfast32 — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ccfast32/)
-
 # arckhe-ccfast32 — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-ccfast32](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-ccfast32/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-ccfast32/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-ccfast32/](https://linnoff88-dev.github.io/arckhe-ccfast32/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `curso/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
+- `curso`
+- `doc`
+- `index.html`
 
-## Navegação
+## Na mesma família (N14)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-ccfast32/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-ccfast32)
+Outros projetos do núcleo **N14** — Claude Code / Codex (ferramentas e cursos):
+
+- [claude-code-2-na-pratica](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/guia/)
+- [claude-gestor-agentes](https://linnoff88-dev.github.io/arckhe-claude-gestor-agentes/guia/)
+- [medidor-de-limite](https://linnoff88-dev.github.io/arckhe-medidor-de-limite/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-ccfast32](https://github.com/linnoff88-dev/arckhe-ccfast32)
+ARCKHÉ AI · [arckhe-ccfast32](https://github.com/linnoff88-dev/arckhe-ccfast32)
